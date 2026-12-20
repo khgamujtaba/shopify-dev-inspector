@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "Shopify Dev Inspector",
-  "version": "2.2.2",
+  "name": "Shopify Dev Inspector: Theme & App Detector",
+  "version": "2.2.3",
   "description": "Inspect Shopify stores, detect themes and Hydrogen, view key store info, and identify 50 tested Shopify apps.",
   "permissions": [
     "activeTab"
