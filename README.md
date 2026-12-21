@@ -2,7 +2,7 @@
 
 A free Chrome extension that shows how any Shopify store is built, in one click: its theme, whether it is headless, its language and currency, and which of 50 tested Shopify apps it runs.
 
-**[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/shopify-dev-inspector/ibfcjfhmgbkmlckbbmlfmhcakiikaccf)** · [More about the extension](https://www.ahmadmujtaba.com/tools)
+**[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/shopify-dev-inspector/ibfcjfhmgbkmlckbbmlfmhcakiikaccf)** · **[Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/jiklfnloeiidepnmlkieljjgddkgmkcb)** · [More about the extension](https://www.ahmadmujtaba.com/tools)
 
 ## Features
 
